@@ -2,6 +2,7 @@
 
 📁 Архитектурная структура папок
 
+```
 com.techmatrix18.mappoints/
 │
 ├── data/                         # СЛОЙ ДАННЫХ (Data Layer)
@@ -42,4 +43,4 @@ com.techmatrix18.mappoints/
 │       └── Type.kt
 │
 └── MainActivity.kt               # Входная точка (Запускает главный экран навигации)
-
+```
